@@ -27,3 +27,7 @@ Kunstmaan\NodeBundle\Entity\NodeTranslation:
     -
       rel: self
       href: expr('/api/nodes/' ~ object.getNode().getId() ~ '/translations')
+    -
+      rel: public
+      href: "expr(service('router').generate('_slug', {'url': object.getUrl(), '_locale': object.getLang()}, 0))"
+
