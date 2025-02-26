@@ -23,7 +23,7 @@ nelmio_api_doc:
             contentType:
               type: "string"
             metadata:
-              type: "string"
+              type: "object"
             filetype:
               type: "string"
 

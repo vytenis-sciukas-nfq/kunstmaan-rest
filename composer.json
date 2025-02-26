@@ -21,6 +21,7 @@
         "kunstmaan/config-bundle": "^5.2|^6.0",
         "kunstmaan/dashboard-bundle": "5.2|^6.0",
         "kunstmaan/menu-bundle": "5.2|^6.0",
+        "kunstmaan/media-bundle": "5.2|^6.0",
         "kunstmaan/node-search-bundle": "5.2|^6.0",
         "kunstmaan/redirect-bundle": "5.2|^6.0",
         "kunstmaan/search-bundle": "5.2|^6.0",
