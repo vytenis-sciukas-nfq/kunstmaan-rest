@@ -5,7 +5,6 @@ Kunstmaan\FormBundle\Entity\FormSubmission:
       expose: true
     ipAddress:
       expose: true
-      serialized_name: ipAddress
     node:
       expose: true
     lang:

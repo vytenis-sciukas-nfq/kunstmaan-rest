@@ -32,7 +32,7 @@ Kunstmaan\NodeBundle\Entity\Node:
       href: expr('/api/nodes/' ~ object.getId())
       groups: [Default]
     -
-      rel: node_translations
+      rel: nodeTranslations
       href: expr('/api/nodes/' ~ object.getId() ~ '/translations')
       groups: [Default]
       embedded:

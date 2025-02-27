@@ -4,6 +4,5 @@ Kunstmaan\AdminBundle\Entity\BaseUser:
     id:
       expose: true
     adminLocale:
-      serialized_name: adminLocale
       type: string
       expose: true
