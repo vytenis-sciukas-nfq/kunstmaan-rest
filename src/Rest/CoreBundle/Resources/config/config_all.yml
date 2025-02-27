@@ -22,6 +22,8 @@ fos_rest:
             Symfony\Component\HttpKernel\Exception\BadRequestHttpException: true
 
 jms_serializer:
+    property_naming:
+        id: jms_serializer.identical_property_naming_strategy
     metadata:
       auto_detection: true
       directories:
