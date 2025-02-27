@@ -25,6 +25,6 @@ Kunstmaan\MediaBundle\Entity\Folder:
 
   virtual_properties:
       parentId:
-          exp: "object.getParent() ? object.getParent().getId():null"
+          exp: "object.getParent() ? object.getParent().getId() : null"
           serialized_name: parentId
           type: integer

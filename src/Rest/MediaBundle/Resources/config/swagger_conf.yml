@@ -39,6 +39,8 @@ nelmio_api_doc:
               type: "string"
             parentId:
               type: "integer"
+            parent:
+              $ref: '#/components/schemas/Folder'
             lft:
               type: "integer"
             rgt:
