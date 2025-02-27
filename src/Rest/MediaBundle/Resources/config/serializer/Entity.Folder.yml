@@ -10,7 +10,6 @@ Kunstmaan\MediaBundle\Entity\Folder:
           max_depth: 1
       internalName:
           expose: true
-          serialized_name: internalName
       rel:
           expose: true
       lft:

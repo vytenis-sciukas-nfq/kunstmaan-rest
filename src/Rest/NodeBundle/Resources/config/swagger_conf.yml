@@ -8,11 +8,11 @@ nelmio_api_doc:
           properties:
             id:
               type: "integer"
-            hidden_from_nav:
+            hiddenFromNav:
               type: "boolean"
-            ref_entity_name:
+            refEntityName:
               type: "string"
-            internal_name:
+            internalName:
               type: "string"
             slug:
               type: "string"
@@ -51,7 +51,7 @@ nelmio_api_doc:
           properties:
             page:
               $ref: '#/components/schemas/ApiEntity'
-            page_template:
+            pageTemplate:
               $ref: '#/components/schemas/ApiPageTemplate'
             node:
               $ref: '#/components/schemas/PostNode'
@@ -59,7 +59,7 @@ nelmio_api_doc:
               $ref: '#/components/schemas/Seo'
             author:
               $ref: '#/components/schemas/Author'
-            node_translation:
+            nodeTranslation:
               $ref: '#/components/schemas/PostNodeTranslation'
 
         Seo:
@@ -96,7 +96,7 @@ nelmio_api_doc:
             _embedded:
               type: object
               properties:
-                node_translations:
+                nodeTranslations:
                   type: array
                   items:
                     $ref: '#/components/schemas/GetNodeTranslation'
@@ -141,9 +141,9 @@ nelmio_api_doc:
               type: "integer"
             owner:
               type: "string"
-            ref_id:
+            refId:
               type: "integer"
-            ref_entity_name:
+            refEntityName:
               type: "string"
 
         NestedNode:
@@ -222,7 +222,7 @@ nelmio_api_doc:
           properties:
             name:
               type: "string"
-            page_parts:
+            pageParts:
               type: "array"
               items:
                 $ref: '#/components/schemas/ApiPagePart'
@@ -242,7 +242,7 @@ nelmio_api_doc:
           allOf:
             - $ref: '#/components/schemas/ApiPage'
           properties:
-            node_version:
+            nodeVersion:
               $ref: '#/components/schemas/NodeVersion'
 
         PostApiPage:

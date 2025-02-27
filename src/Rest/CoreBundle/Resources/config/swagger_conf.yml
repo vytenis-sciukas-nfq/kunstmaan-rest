@@ -50,5 +50,5 @@ nelmio_api_doc:
                   type: "array"
                   items: {}  # Placeholder for overriding items type
             page: { type: "integer" }
-            total_pages: { type: "integer" }
-            total_items: { type: "integer" }
+            totalPages: { type: "integer" }
+            totalItems: { type: "integer" }
